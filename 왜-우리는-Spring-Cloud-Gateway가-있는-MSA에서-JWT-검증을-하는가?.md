@@ -4,5 +4,5 @@
 
 # 우리의 아키텍처
 <div align="center">
-![architecture](https://github.com/nhnacademy-be6-5ritang/book-store-back/assets/111658806/f9034d04-ff31-4740-b06e-788acaf88654)
+  <img src="https://github.com/nhnacademy-be6-5ritang/book-store-back/assets/111658806/f9034d04-ff31-4740-b06e-788acaf88654"/>
 </div>
