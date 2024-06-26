@@ -1,1 +1,1 @@
-werqwqerqwrewqer
+© NHN Academy 5팀 "오리탕"
