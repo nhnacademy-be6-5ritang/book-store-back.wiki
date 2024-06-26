@@ -3,4 +3,4 @@
 이러한 JWT가 우리가 발급한 JWT인지, 위조된 건 아닌지, 유통기한(만료)이 지난 건 아닌지, 등의 검증을 해야한다.
 
 # 우리의 아키텍처
-![architecture](https://github.com/nhnacademy-be6-5ritang/book-store-back/assets/111658806/f9034d04-ff31-4740-b06e-788acaf88654)
+<center>![architecture](https://github.com/nhnacademy-be6-5ritang/book-store-back/assets/111658806/f9034d04-ff31-4740-b06e-788acaf88654)</center>
