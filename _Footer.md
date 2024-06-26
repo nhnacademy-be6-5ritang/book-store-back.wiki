@@ -1,1 +1,1 @@
-© NHN Academy 5팀 "오리탕"
+© 2024 NHN Academy 5팀 "오리탕". All Rights Reserved.
