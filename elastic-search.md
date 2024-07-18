@@ -53,3 +53,7 @@ elasticsearch.password: "생성된_kibana_system_비밀번호"
 ```
 
 docker restart kibana
+
+
+http://133.186.134.30:5601/
+브라우저에서 Kibana에 접속하면 이제 로그인 화면이 나타날 것입니다. 'elastic' 사용자와 그에 해당하는 비밀번호로 로그인할 수 있습니다.
