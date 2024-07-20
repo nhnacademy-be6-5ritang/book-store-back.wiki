@@ -24,6 +24,7 @@ services:
     volumes:
       - ./logstash.conf:/usr/share/logstash/pipeline/logstash.conf
       - ./mysql-connector-java-8.0.25.jar:/usr/share/logstash/mysql-connector-java.jar
+      - ./template.json:/usr/share/logstash/template.json
     ports:
       - "5044:5044"
     depends_on:
